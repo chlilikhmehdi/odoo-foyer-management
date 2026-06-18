@@ -1,0 +1,9 @@
+venv/
+venv-odoo-17/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.sqlite3
+.env
+odoo/.idea/
